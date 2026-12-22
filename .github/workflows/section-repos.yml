@@ -10,6 +10,7 @@ concurrency:
 
 jobs:
   run:
+    if: github.repository == 'total-typescript/react-typescript-tutorial'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
